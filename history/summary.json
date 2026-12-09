@@ -12,7 +12,7 @@
     "uptimeYear": "99.94%",
     "time": 147,
     "timeDay": 131,
-    "timeWeek": 88,
+    "timeWeek": 90,
     "timeMonth": 104,
     "timeYear": 120,
     "dailyMinutesDown": {
@@ -29,17 +29,17 @@
     "url": "https://www.101si.com.ar",
     "icon": "https://icons.duckduckgo.com/ip3/www.101si.com.ar.ico",
     "slug": "101-si",
-    "status": "down",
-    "uptime": "57.59%",
-    "uptimeDay": "90.47%",
-    "uptimeWeek": "98.64%",
-    "uptimeMonth": "98.52%",
-    "uptimeYear": "96.91%",
-    "time": 1308,
-    "timeDay": 3384,
-    "timeWeek": 1233,
-    "timeMonth": 1249,
-    "timeYear": 1436,
+    "status": "up",
+    "uptime": "57.57%",
+    "uptimeDay": "35.07%",
+    "uptimeWeek": "90.72%",
+    "uptimeMonth": "96.70%",
+    "uptimeYear": "96.80%",
+    "time": 1307,
+    "timeDay": 2216,
+    "timeWeek": 1257,
+    "timeMonth": 1242,
+    "timeYear": 1437,
     "dailyMinutesDown": {
       "2026-01-02": 758,
       "2026-01-01": 1440,
@@ -63,7 +63,7 @@
       "2026-08-07": 314,
       "2026-10-11": 199,
       "2026-11-20": 513,
-      "2026-12-09": 137
+      "2026-12-09": 935
     }
   },
   {
@@ -79,7 +79,7 @@
     "uptimeYear": "99.35%",
     "time": 528,
     "timeDay": 402,
-    "timeWeek": 407,
+    "timeWeek": 415,
     "timeMonth": 444,
     "timeYear": 524,
     "dailyMinutesDown": {
@@ -139,7 +139,7 @@
     "uptimeYear": "98.73%",
     "time": 2361,
     "timeDay": 2966,
-    "timeWeek": 2697,
+    "timeWeek": 2715,
     "timeMonth": 2775,
     "timeYear": 2713,
     "dailyMinutesDown": {
@@ -172,7 +172,7 @@
     "uptimeYear": "99.88%",
     "time": 1231,
     "timeDay": 1081,
-    "timeWeek": 1041,
+    "timeWeek": 1048,
     "timeMonth": 1083,
     "timeYear": 1177,
     "dailyMinutesDown": {
